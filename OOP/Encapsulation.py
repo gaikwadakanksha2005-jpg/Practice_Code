@@ -1,10 +1,11 @@
-class Student:
-    def __init__(self,name,marks):
-        self.name=name
-        self.___marks=marks
+class Bank:
 
-    def display(self):
-        print("Name:",self.name)
-        print("Marks:",self.___marks)
-s1=Student("Akanksha",85)
-s1.display() 
+    def __init__(self,balance):
+        self.__balance = balance
+
+    def show_balance(self):
+        print("Balance:", self.__balance)
+n=int(input("Enter number:"))
+b1 = Bank(n)
+
+b1.show_balance()
